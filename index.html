@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElegantGlow | Luxury Female Beauty Parlour</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Elegant<span>Glow</span></a>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#services">Services</a>
+            <a href="#booking" class="btn-book">Book Now</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Expert Care For Her Glow</h1>
+            <p>A dedicated oasis for women. From premium facials to rejuvenating spa sessions, escape to premium comfort right at your doorstep or in-studio.</p>
+            <a href="#booking" class="btn-book">Schedule an Appointment</a>
+        </div>
+        <div class="hero-img-wrapper">
+            <img src="./assests/parlourhome.png" alt="Women Relaxing in a Female Parlour" class="hero-img">
+        </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+        <h2 class="section-title">Authentic Parlour Experiences</h2>
+        <div class="gallery-mosaic">
+            <div class="mosaic-item mosaic-threading">
+                <img src="./assests/facePack.png" alt="Female Eyebrow Threading">
+            </div>
+            <div class="mosaic-item mosaic-mani">
+                <img src="./assests/haircolor.png" alt="Female Client Manicure">
+            </div>
+            <div class="mosaic-item mosaic-sitting">
+                <img src="./assests/Thearding.png" alt="Women in Salon Seats">
+            </div>
+            <div class="mosaic-item mosaic-pedi">
+                <img src="./assests/head.png" alt="Detailed Pedicure Spa">
+            </div>
+            <div class="mosaic-item mosaic-tools">
+                <img src="./assests/haircut2.png" alt="Professional Beauty Tools">
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="section-title">Our Services Menu</h2>
+
+        <div class="service-category" id="category-packages">
+            <h3>1. Super Saver Packages</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>Make Your Own Package</h4>
+                    <p>Customize a bundle with options for waxing, facials, and pedicures.</p>
+                    <div class="price">₹3,645 <small><s>(Was ₹4,556)</s></small></div>
+                    <p class="duration">🕒 3 hrs 35 mins</p>
+                    <button class="btn-card" onclick="selectService('Make Your Own Package', 3645)">Select Package</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Wax & Glow Package Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Monthly Maintenance Package</h4>
+                    <p>Includes roll-on waxing, cleanup, foot cut/file & polish, and facial hair threading.</p>
+                    <div class="price">₹2,407 <small><s>(Was ₹2,674)</s></small></div>
+                    <p class="duration">🕒 2 hrs 10 mins</p>
+                    <button class="btn-card" onclick="selectService('Monthly Maintenance Package', 2407)">Select Package</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Monthly Maintenance Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Wax & Glow Package</h4>
+                    <p>Combines waxing, a glass-skin hydration facial, and threading.</p>
+                    <div class="price">₹2,826 <small><s>(Was ₹3,325)</s></small></div>
+                    <p class="duration">🕒 2 hrs 30 mins</p>
+                    <button class="btn-card" onclick="selectService('Wax & Glow Package', 2826)">Select Package</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Wax & Glow Package Steps')">Inspect</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-category" id="category-waxing">
+            <h3>2. Waxing & Threading</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>Roll-on Waxing</h4>
+                    <p>Low-heat, 100% colophony-free application.</p>
+                    <div class="price">Starts at ₹1,099</div>
+                    <button class="btn-card" onclick="selectService('Roll-on Waxing', 1099)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Roll-On Waxing Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Spatula Waxing</h4>
+                    <p>Painless hair removal using either RICA or honey wax.</p>
+                    <div class="price">Starts at ₹799</div>
+                    <button class="btn-card" onclick="selectService('Spatula Waxing', 799)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Spatula Waxing Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>RICA Brazilian Stripless Bikini Waxing</h4>
+                    <p>Specialized, painless peel-off intimate waxing for the full pelvic area.</p>
+                    <div class="price">₹1,399 <small><s>(Was ₹1,848)</s></small></div>
+                    <p class="duration">🕒 45 mins</p>
+                    <button class="btn-card" onclick="selectService('RICA Brazilian Waxing', 1399)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('RICA Brazilian Stripless Bikini Waxing Steps')">Inspect</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-category" id="category-korean">
+            <h3>3. Korean Facials</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>Korean Glass Hydration Facial</h4>
+                    <p>Deep hydration suitable for normal to dry skin.</p>
+                    <div class="price">₹1,749</div>
+                    <p class="duration">🕒 1 hr 20 mins</p>
+                    <button class="btn-card" onclick="selectService('Korean Glass Hydration Facial', 1749)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Korean Glass Hydration Facial Steps')">Inspect</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-category" id="category-signature">
+            <h3>4. Signature Facials</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>Ashwagandha Tan Removal Facial</h4>
+                    <div class="price">₹1,399</div>
+                    <p class="duration">🕒 1 hr 20 mins</p>
+                    <button class="btn-card" onclick="selectService('Ashwagandha Tan Removal Facial', 1399)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Ashwagandha Tan Removal Facial Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>O3+ Shine & Glow Facial</h4>
+                    <div class="price">₹1,799</div>
+                    <p class="duration">🕒 1 hr 20 mins</p>
+                    <button class="btn-card" onclick="selectService('O3+ Shine & Glow Facial', 1799)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('O3+ Shine & Glow Facial Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>O3+ Feel Youthful Facial</h4>
+                    <div class="price">₹1,699</div>
+                    <p class="duration">🕒 1 hr 20 mins</p>
+                    <button class="btn-card" onclick="selectService('O3+ Feel Youthful Facial', 1699)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('O3+ Feel Youthful Facial Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Kumkumadi Ubtan Hydration Facial</h4>
+                    <div class="price">₹1,299</div>
+                    <p class="duration">🕒 1 hr 20 mins</p>
+                    <button class="btn-card" onclick="selectService('Kumkumadi Ubtan Hydration Facial', 1299)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Kumkumadi Ubtan Hydration Facial Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Firming Wine Glow Facial</h4>
+                    <div class="price">₹1,349</div>
+                    <p class="duration">🕒 1 hr 15 mins</p>
+                    <button class="btn-card" onclick="selectService('Firming Wine Glow Facial', 1349)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Firming Wine Glow Facial Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Sara Lightening Glow Facial</h4>
+                    <div class="price">₹1,199</div>
+                    <p class="duration">🕒 1 hr 20 mins</p>
+                    <button class="btn-card" onclick="selectService('Sara Lightening Glow Facial', 1199)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Sara Lightening Glow Facial Steps')">Inspect</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-category" id="category-cleanups">
+            <h3>5. Cleanups</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>Power Glow Cleanup</h4>
+                    <div class="price">₹699</div>
+                    <p class="duration">🕒 50 mins</p>
+                    <button class="btn-card" onclick="selectService('Power Glow Cleanup', 699)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Power Glow Cleanup Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Sara Fruit Cleanup</h4>
+                    <div class="price">₹799</div>
+                    <p class="duration">🕒 45 mins</p>
+                    <button class="btn-card" onclick="selectService('Sara Fruit Cleanup', 799)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Sara Fruit Cleanup Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Pinacolada Cleanup</h4>
+                    <div class="price">₹859</div>
+                    <p class="duration">🕒 45 mins</p>
+                    <button class="btn-card" onclick="selectService('Pinacolada Cleanup', 859)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Pinacolada Cleanup Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Anti-Tan Cleanup</h4>
+                    <div class="price">₹999</div>
+                    <p class="duration">🕒 45 mins</p>
+                    <button class="btn-card" onclick="selectService('Anti-Tan Cleanup', 999)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Anti-Tan Cleanup Steps')">Inspect</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-category" id="category-pedi">
+            <h3>6. Pedicures & Manicures</h3>
+            <div class="cards">
+                <div class="card">
+                    <h4>Basic Nail Care</h4>
+                    <p>Cut, file, and polish.</p>
+                    <div class="price">₹249</div>
+                    <p class="duration">🕒 15 mins</p>
+                    <button class="btn-card" onclick="selectService('Basic Nail Care', 249)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Basic Nail Care Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Chocolate & Vanilla Pedicure</h4>
+                    <div class="price">Starts at ₹1,059</div>
+                    <p class="duration">🕒 1 hr 15 mins</p>
+                    <button class="btn-card" onclick="selectService('Chocolate & Vanilla Pedicure', 1059)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Chocolate & Vanilla Pedicure Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Candle Spa Manicure</h4>
+                    <div class="price">₹1,149</div>
+                    <p class="duration">🕒 60 mins</p>
+                    <button class="btn-card" onclick="selectService('Candle Spa Manicure', 1149)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Candle Spa Manicure Steps')">Inspect</button>
+                </div>
+                <div class="card">
+                    <h4>Candle Spa Pedicure</h4>
+                    <p>Himalayan salt & peppermint oil.</p>
+                    <div class="price">Starts at ₹1,349</div>
+                    <p class="duration">🕒 1 hr 20 mins</p>
+                    <button class="btn-card" onclick="selectService('Candle Spa Pedicure', 1349)">Select Service</button>
+                    <button class="btn-inspect" onclick="openInspectionPanel('Candle Spa Pedicure Steps')">Inspect</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="inspect-modal" id="inspectionModal">
+        <div class="inspect-content-box">
+            <div class="inspect-header">
+                <h4 id="inspectTitle">Process Steps</h4>
+                <button class="inspect-close-btn" onclick="closeInspectionPanel()">×</button>
+            </div>
+            <div class="inspect-content" id="inspectContent">
+                </div>
+        </div>
+    </div>
+
+    <section class="booking" id="booking">
+        <h2 class="section-title">Book & Pay Online</h2>
+        <div class="booking-container">
+            
+            <form class="form-grid" id="bookingForm" onsubmit="proceedToPayment(event)">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" required placeholder="Priya Sharma">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required placeholder="+91 98765 43210" pattern="[0-9]{10}">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="priya@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="service">Select Service</label>
+                    <input type="text" id="service" placeholder="Click any service above to select" readonly required style="background: #F8F9FA;">
+                </div>
+                <div class="form-group">
+                    <label for="date">Select Date & Time</label>
+                    <input type="datetime-local" id="date" required>
+                </div>
+                <button type="submit" class="submit-btn">Next: Proceed to Payment</button>
+            </form>
+
+            <div class="payment-selection" id="paymentSelectionArea" style="display: none;">
+                <h3 style="font-family: 'Playfair Display', serif; color: var(--text-dark); margin-bottom: 15px;">Complete Payment</h3>
+                
+                <div class="pay-option" id="optUpi" onclick="selectPayOption('upi')">
+                    <img src="https://img.icons8.com/color/96/google-logo.png" alt="Google Pay logo">
+                    <img src="https://img.icons8.com/color/96/paytm.png" alt="Paytm logo">
+                    <div>
+                        <h4>Online Payment (GPay, Paytm, etc.)</h4>
+                        <p>Instant UPI confirmation</p>
+                    </div>
+                </div>
+
+                <div class="payment-form-area" id="paymentFormArea">
+                    <div class="upi-qr-wrapper" id="upiForm">
+                        <h4>Scan QR Code for <span id="payableAmount" style="color:var(--secondary);">₹0.00</span></h4>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/QR_code_for_mobile_English_Wikipedia.svg" alt="Fictional UPI QR Code" class="upi-qr">
+                        <div class="upi-icons">
+                            <img src="https://img.icons8.com/color/48/google-logo.png" alt="GPay Logo" style="width:25px;">
+                            <img src="https://img.icons8.com/color/48/paytm.png" alt="Paytm Logo" style="width:25px;">
+                        </div>
+                    </div>
+                </div>
+
+                <button class="submit-btn" id="submitBtn" onclick="handleBooking(event)" disabled>Complete Transaction</button>
+                <button class="back-btn" onclick="goBackToForm()">Back to Info</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content">
+            <h3>Booking Confirmed!</h3>
+            <p>Thanks for choosing ElegantGlow. We've sent a confirmation receipt to your email. See you soon!</p>
+            <button class="close-btn" onclick="closeModal()">Close Window</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <h4>About ElegantGlow</h4>
+                <p>ElegantGlow is an expert female beauty parlour offering premium cosmetic and beauty care services. Our core commitment is to deliver highly relaxing, premium experiences right to your home or in our luxury studio.</p>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2026 ElegantGlow Beauty Parlour. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
